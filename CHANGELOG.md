@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.144](https://github.com/brickhouse-tech/debug-fabulous/compare/v2.0.143...v2.0.144) (2026-12-10)
+
 ## [2.0.143](https://github.com/brickhouse-tech/debug-fabulous/compare/v2.0.142...v2.0.143) (2026-12-09)
 
 ## [2.0.142](https://github.com/brickhouse-tech/debug-fabulous/compare/v2.0.141...v2.0.142) (2026-12-05)
